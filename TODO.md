@@ -16,4 +16,8 @@
 - [x] Build React frontend with login screen, chat interface, and language selector
 - [x] Implement multilingual UI using TailwindCSS
 - [x] Add real-time features like online user list, message status
-- [ ] Prepare for deployment to Render and Vercel
+- [x] Prepare for deployment to Render and Vercel
+  - [x] Update translation.js for Linux deployment (remove Windows cd command)
+  - [x] Add build script to package.json
+  - [x] Create render.yaml for Render deployment
+  - [x] Update README.md with detailed deployment instructions

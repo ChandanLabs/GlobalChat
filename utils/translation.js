@@ -33,9 +33,8 @@ const translateMessage = async (text, fromLang, toLang) => {
   const sanitizedText = sanitizeText(text);
   
   // IMPORTANT: Assumes 'lingo' is in the system's PATH or you are using npx.
-  // For a hackathon, using npx is a reliable choice.
-  // Change working directory to the project root where lingoconfig.json is located
-  const command = `cd /d "c:\\Users\\chandan2005\\Desktop\\node js Udemy\\nodejs-piyush\\Project\\03\\globalchat" && npx lingo-cli translate --text ${sanitizedText} --from ${fromLang} --to ${toLang}`;
+  // For deployment on Linux (Render.com), use relative path from project root
+  const command = `npx lingo-cli translate --text ${sanitizedText} --from ${fromLang} --to ${toLang}`;
 
   try {
     console.log(`Executing translation: [${command}]`);

@@ -132,15 +132,56 @@ globalchat/
 
 ## Deployment
 
-### Backend (Render/AWS EC2)
-1. Push code to GitHub
-2. Connect to Render or deploy to EC2
-3. Set environment variables
-4. Update MongoDB URI for production
+### Backend (Render.com)
+1. **Push code to GitHub** - Ensure all files are committed and pushed to your repository
+
+2. **Create Render account** - Sign up at render.com if you haven't already
+
+3. **Connect Repository**:
+   - Go to Dashboard → New → Web Service
+   - Connect your GitHub repository
+   - Select the `globalchat` folder as the root directory
+
+4. **Configure Build Settings**:
+   - **Runtime**: Node
+   - **Build Command**: `npm install`
+   - **Start Command**: `npm start`
+
+5. **Environment Variables** (set in Render dashboard):
+   ```
+   NODE_ENV=production
+   MONGO_URI=your_mongodb_atlas_connection_string
+   PORT=10000
+   ```
+
+6. **Deploy** - Click "Create Web Service" and wait for deployment
+
+### Frontend (Vercel)
+1. **Build the React app**:
+   ```bash
+   cd frontend
+   npm run build
+   ```
+
+2. **Deploy to Vercel**:
+   - Push the built files to GitHub
+   - Connect repository to Vercel
+   - Set build command: `npm run build`
+   - Set output directory: `build`
+
+3. **Update API URLs** - Update the frontend to point to your Render backend URL
 
 ### Database
 - Use MongoDB Atlas for production
-- Ensure proper security configurations
+- Create a free cluster at mongodb.com/atlas
+- Whitelist Render's IP addresses (0.0.0.0/0 for development)
+- Get connection string and set as MONGO_URI environment variable
+
+### Alternative: Manual Render Deployment
+If using `render.yaml`:
+1. Push code to GitHub
+2. Use Render's "Blueprint" feature to deploy from `render.yaml`
+3. Set environment variables in Render dashboard
 
 ## Testing
 
