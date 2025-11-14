@@ -1,0 +1,12 @@
+{
+  "project": "globalchat",
+  "languages": ["en", "hi", "fr"],
+  "defaultLanguage": "en",
+  "resources": [
+    {
+      "pathname": "locales",
+      "dataPath": "locales",
+      "token": "api_sjnrbpfuu1ynxshubv730fvx"
+    }
+  ]
+}

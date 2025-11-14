@@ -1,0 +1,10 @@
+{
+  "welcome": "GlobalChat में आपका स्वागत है!",
+  "enterName": "अपना नाम दर्ज करें",
+  "selectLanguage": "अपनी भाषा चुनें",
+  "typeMessage": "एक संदेश टाइप करें...",
+  "send": "भेजें",
+  "online": "ऑनलाइन",
+  "connecting": "कनेक्ट हो रहा है...",
+  "error": "एक त्रुटि हुई"
+}

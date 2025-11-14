@@ -1,0 +1,10 @@
+{
+  "welcome": "Welcome to GlobalChat!",
+  "enterName": "Enter your name",
+  "selectLanguage": "Select your language",
+  "typeMessage": "Type a message...",
+  "send": "Send",
+  "online": "Online",
+  "connecting": "Connecting...",
+  "error": "An error occurred"
+}
